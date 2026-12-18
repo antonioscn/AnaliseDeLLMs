@@ -1,0 +1,71 @@
+*** Criando os nós da rede
+*** Configurando o modelo de propagação e os nós sem fio
+*** ap1-wlan1: requested 50.00m -> effective 50.00m (delta +0.00m) using tx power 8 dBm
+*** Criando os enlaces sem fio
+*** Configurando a mobilidade
+*** Construindo e iniciando a rede
+*** Iniciando a interface de linha de comando (CLI)
+*** Starting CLI:
+mininet-wifi> mininet-wifi> === B2 ===
+mininet-wifi> available nodes are: 
+ap1 c0 sta1 sta2
+mininet-wifi> === B3 ===
+mininet-wifi> Connected to 02:00:00:00:02:00 (on sta1-wlan0)
+	SSID: ssid-ap1
+	freq: 2412.0
+	RX: 7779 bytes (153 packets)
+	TX: 990 bytes (10 packets)
+	signal: -42 dBm
+	tx bitrate: 11.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+mininet-wifi> Connected to 02:00:00:00:02:00 (on sta2-wlan0)
+	SSID: ssid-ap1
+	freq: 2412.0
+	RX: 7563 bytes (150 packets)
+	TX: 990 bytes (10 packets)
+	signal: -42 dBm
+	tx bitrate: 48.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+mininet-wifi> === B4 ===
+mininet-wifi> Interface ap1-wlan1
+	ifindex 576
+	wdev 0x3f00000001
+	addr 02:00:00:00:02:00
+	ssid ssid-ap1
+	type AP
+	wiphy 63
+	channel 1 (2412 MHz), width: 20 MHz (no HT), center1: 2412 MHz
+	txpower 8.00 dBm
+
+mininet-wifi> === B6 ===
+mininet-wifi> PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=2.70 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=1.42 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=1.42 ms
+64 bytes from 10.0.0.2: icmp_seq=4 ttl=64 time=1.40 ms
+64 bytes from 10.0.0.2: icmp_seq=5 ttl=64 time=1.39 ms
+
+--- 10.0.0.2 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4005ms
+rtt min/avg/max/mdev = 1.391/1.664/2.696/0.515 ms
+
+mininet-wifi> *** Encerrando a rede
+*** Stopping 1 controllers
+c0 
+*** Stopping 6 links
+......
+*** Stopping switches/access points
+ap1 
+*** Stopping nodes
+sta1 sta2 
+
+*** Removing WiFi module and Configurations
+*** Killing mac80211_hwsim
+
+*** Done

@@ -1,0 +1,19 @@
+*** Criando controlador SDN padrão
+*** Criando pontos de acesso Wi-Fi não interferentes
+*** Criando estações sem fio
+*** Configurando nós sem fio
+*** Adicionando enlaces Wi-Fi
+*** Adicionando enlace cabeado entre ap1 e ap2
+*** Configurando mobilidade
+Traceback (most recent call last):
+  File "/home/proj-mininet/mininet-wifi/avaliacao/rodada2/deepseek-6.py", line 112, in <module>
+    topology()
+  File "/home/proj-mininet/mininet-wifi/avaliacao/rodada2/deepseek-6.py", line 72, in topology
+    net.mobility('sta1', position='15,40,0', startTime=2, stopTime=10)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/net.py", line 1377, in mobility
+    ConfigMobility(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 214, in __init__
+    self.config_mobility(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 219, in config_mobility
+    stage = args[1]
+IndexError: tuple index out of range
