@@ -1,0 +1,152 @@
+*** Criando a rede
+*** Adicionando estações
+*** Adicionando pontos de acesso
+*** Adicionando controlador
+*** Configurando nós sem fio
+*** ap1-wlan1: minimum tx power (1 dBm) yields 35.00m for requested 35.00m (delta +0.00m)
+*** ap2-wlan1: minimum tx power (1 dBm) yields 35.00m for requested 35.00m (delta +0.00m)
+*** Associando estações aos pontos de acesso
+*** Criando enlace cabeado ap1 <-> ap2
+*** Construindo a rede
+*** Iniciando controlador e pontos de acesso
+*** Executando CLI
+*** Starting CLI:
+mininet-wifi> mininet-wifi> === I2 ===
+mininet-wifi> available nodes are: 
+ap1 ap2 c0 sta1 sta2 sta3 sta4
+mininet-wifi> === I3 ===
+mininet-wifi> ap1-eth2<->ap2-eth2 (OK OK) 
+ap1-wlan1<->wifi (use iw/iwconfig to check connectivity) 
+ap2-wlan1<->wifi (use iw/iwconfig to check connectivity) 
+sta1-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta2-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta3-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta4-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+mininet-wifi> === I4 ===
+mininet-wifi> [('sta1', 'Connected to 02:00:00:00:04:00 (on sta1-wlan0)\r\n\tSSID: ssid-ap1'), ('sta2', 'Connected to 02:00:00:00:04:00 (on sta2-wlan0)\r\n\tSSID: ssid-ap1'), ('sta3', 'Connected to 02:00:00:00:05:00 (on sta3-wlan0)\r\n\tSSID: ssid-ap2'), ('sta4', 'Connected to 02:00:00:00:05:00 (on sta4-wlan0)\r\n\tSSID: ssid-ap2')]
+mininet-wifi> === I5 ===
+mininet-wifi> Interface ap1-wlan1
+	ifindex 254
+	wdev 0x8600000001
+	addr 02:00:00:00:04:00
+	ssid ssid-ap1
+	type AP
+	wiphy 134
+	channel 1 (2412 MHz), width: 20 MHz (no HT), center1: 2412 MHz
+	txpower 1.00 dBm
+
+mininet-wifi> Interface ap2-wlan1
+	ifindex 255
+	wdev 0x8700000001
+	addr 02:00:00:00:05:00
+	ssid ssid-ap2
+	type AP
+	wiphy 135
+	channel 6 (2437 MHz), width: 20 MHz (no HT), center1: 2437 MHz
+	txpower 1.00 dBm
+
+mininet-wifi> === I6 ===
+mininet-wifi> *** Ping: testing ping reachability
+sta1 -> *** sta1 : ('ping -c1  10.0.0.2',)
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=4.33 ms
+
+--- 10.0.0.2 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 4.333/4.333/4.333/0.000 ms
+sta2 *** sta1 : ('ping -c1  10.0.0.3',)
+PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=10.8 ms
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 10.828/10.828/10.828/0.000 ms
+sta3 *** sta1 : ('ping -c1  10.0.0.4',)
+PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=9.74 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 9.737/9.737/9.737/0.000 ms
+sta4 
+sta2 -> *** sta2 : ('ping -c1  10.0.0.1',)
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=2.14 ms
+
+--- 10.0.0.1 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 2.140/2.140/2.140/0.000 ms
+sta1 *** sta2 : ('ping -c1  10.0.0.3',)
+PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=13.0 ms
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 13.044/13.044/13.044/0.000 ms
+sta3 *** sta2 : ('ping -c1  10.0.0.4',)
+PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=11.3 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 11.316/11.316/11.316/0.000 ms
+sta4 
+sta3 -> *** sta3 : ('ping -c1  10.0.0.1',)
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=6.02 ms
+
+--- 10.0.0.1 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 6.021/6.021/6.021/0.000 ms
+sta1 *** sta3 : ('ping -c1  10.0.0.2',)
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=5.57 ms
+
+--- 10.0.0.2 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 5.572/5.572/5.572/0.000 ms
+sta2 *** sta3 : ('ping -c1  10.0.0.4',)
+PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=4.20 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 4.200/4.200/4.200/0.000 ms
+sta4 
+sta4 -> *** sta4 : ('ping -c1  10.0.0.1',)
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=6.47 ms
+
+--- 10.0.0.1 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 6.467/6.467/6.467/0.000 ms
+sta1 *** sta4 : ('ping -c1  10.0.0.2',)
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=6.18 ms
+
+--- 10.0.0.2 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 6.181/6.181/6.181/0.000 ms
+sta2 *** sta4 : ('ping -c1  10.0.0.3',)
+PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=2.16 ms
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 2.159/2.159/2.159/0.000 ms
+sta3 
+*** Results: 0% dropped (12/12 received)
+mininet-wifi> *** Encerrando a rede
+*** Stopping 1 controllers
+c0 
+*** Stopping 7 links
+.......
+*** Stopping switches/access points
+ap1 ap2 
+*** Stopping nodes
+sta1 sta2 sta3 sta4 
+
+*** Removing WiFi module and Configurations
+*** Killing mac80211_hwsim
+
+*** Done

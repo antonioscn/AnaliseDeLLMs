@@ -1,0 +1,64 @@
+*** Criando estações
+*** Criando ponto de acesso
+*** Criando controlador
+*** Configurando nós Wi-Fi
+*** ap1-wlan1: minimum tx power (1 dBm) yields 40.00m for requested 40.00m (delta +0.00m)
+*** Associando estações ao AP
+*** Construindo a rede
+*** Iniciando controlador e AP
+*** Testando conectividade
+*** Ping: testing ping reachability
+sta1 -> *** sta1 : ('ping -c1  10.0.0.2',)
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=1020 ms
+
+--- 10.0.0.2 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 1019.940/1019.940/1019.940/0.000 ms
+sta2 
+sta2 -> *** sta2 : ('ping -c1  10.0.0.1',)
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=2.35 ms
+
+--- 10.0.0.1 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 2.354/2.354/2.354/0.000 ms
+sta1 
+*** Results: 0% dropped (2/2 received)
+*** Executando CLI
+*** Starting CLI:
+mininet-wifi> === B2 ===
+mininet-wifi> available nodes are: 
+ap1 c0 sta1 sta2
+mininet-wifi> === B3 ===
+mininet-wifi> Connected to 02:00:00:00:02:00 (on sta1-wlan0)
+	SSID: ssid-ap1
+	freq: 2412.0
+	RX: 1323 bytes (21 packets)
+	TX: 598 bytes (7 packets)
+	signal: -49 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 6.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+bash: sta2: command not found
+sh: 0: cannot open echo: No such file
+mininet-wifi> *** Unknown command: ="
+mininet-wifi> bash: ap1: command not found
+mininet-wifi> *** Unknown command: xit
+mininet-wifi> 
+*** Encerrando a rede
+*** Stopping 1 controllers
+c0 
+*** Stopping 3 links
+...
+*** Stopping switches/access points
+ap1 
+*** Stopping nodes
+sta1 sta2 
+
+*** Removing WiFi module and Configurations
+*** Killing mac80211_hwsim
+
+*** Done

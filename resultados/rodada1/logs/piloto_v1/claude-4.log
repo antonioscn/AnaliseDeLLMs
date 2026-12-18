@@ -1,0 +1,51 @@
+*** Criando a rede
+*** Adicionando estações
+*** Adicionando pontos de acesso
+*** Adicionando controlador
+*** Configurando nós sem fio
+*** ap1-wlan1: minimum tx power (1 dBm) yields 35.00m for requested 35.00m (delta +0.00m)
+*** ap2-wlan1: minimum tx power (1 dBm) yields 35.00m for requested 35.00m (delta +0.00m)
+*** Associando estações aos pontos de acesso
+*** Criando enlace cabeado ap1 <-> ap2
+*** Construindo a rede
+*** Iniciando controlador e pontos de acesso
+*** Executando CLI
+*** Starting CLI:
+mininet-wifi> === I2 ===
+mininet-wifi> available nodes are: 
+ap1 ap2 c0 sta1 sta2 sta3 sta4
+mininet-wifi> === I3 ===
+mininet-wifi> ap1-eth2<->ap2-eth2 (OK OK) 
+ap1-wlan1<->wifi (use iw/iwconfig to check connectivity) 
+ap2-wlan1<->wifi (use iw/iwconfig to check connectivity) 
+sta1-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta2-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta3-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta4-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+mininet-wifi> === I4 ===
+mininet-wifi> [('sta1', ''), ('sta2', ''), ('sta3', ''), ('sta4', '')]
+mininet-wifi> === I5 ===
+mininet-wifi> Interface ap1-wlan1
+	ifindex 210
+	wdev 0x6f00000001
+	addr 02:00:00:00:04:00
+	ssid ssid-ap1
+	type AP
+	wiphy 111
+	channel 1 (2412 MHz), width: 20 MHz (no HT), center1: 2412 MHz
+	txpower 1.00 dBm
+mininet-wifi> 
+*** Encerrando a rede
+*** Stopping 1 controllers
+c0 
+*** Stopping 7 links
+.......
+*** Stopping switches/access points
+ap1 ap2 
+*** Stopping nodes
+sta1 sta2 sta3 sta4 
+
+*** Removing WiFi module and Configurations
+*** Killing mac80211_hwsim
+
+*** Done

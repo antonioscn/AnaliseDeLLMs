@@ -1,0 +1,22 @@
+*** Criando estações (sta1, sta2)
+*** Criando ponto de acesso (ap1)
+*** Criando controlador SDN (c0)
+*** Configurando nós
+*** ap1-wlan1: minimum tx power (1 dBm) yields 60.00m for requested 60.00m (delta +0.00m)
+*** Adicionando enlaces (estações -> AP via Wi-Fi)
+*** Construindo a rede
+*** Iniciando controlador c0
+*** Iniciando ponto de acesso ap1
+*** Iniciando mobilidade
+Traceback (most recent call last):
+  File "/home/proj-mininet/mininet-wifi/avaliacao/rodada1/deepseek-1.py", line 62, in <module>
+    topology()
+  File "/home/proj-mininet/mininet-wifi/avaliacao/rodada1/deepseek-1.py", line 50, in topology
+    net.mobility(sta1, 'start', time=1)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/net.py", line 1377, in mobility
+    ConfigMobility(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 214, in __init__
+    self.config_mobility(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 223, in config_mobility
+    else node.coord[0].split(',')
+AttributeError: 'Station' object has no attribute 'coord'

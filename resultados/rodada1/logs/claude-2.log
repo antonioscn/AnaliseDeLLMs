@@ -1,0 +1,74 @@
+*** Criando a rede
+*** Adicionando estações
+*** Adicionando ponto de acesso
+*** Adicionando controlador
+*** Configurando nós sem fio
+*** ap1-wlan1: minimum tx power (1 dBm) yields 40.00m for requested 40.00m (delta +0.00m)
+*** Criando enlaces Wi-Fi
+*** Construindo a rede
+*** Iniciando controlador e ponto de acesso
+*** Executando CLI
+*** Starting CLI:
+mininet-wifi> mininet-wifi> === B2 ===
+mininet-wifi> available nodes are: 
+ap1 c0 sta1 sta2
+mininet-wifi> === B3 ===
+mininet-wifi> Connected to 02:00:00:00:02:00 (on sta1-wlan0)
+	SSID: ssid-ap1
+	freq: 2412.0
+	RX: 7267 bytes (145 packets)
+	TX: 910 bytes (10 packets)
+	signal: -49 dBm
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+mininet-wifi> Connected to 02:00:00:00:02:00 (on sta2-wlan0)
+	SSID: ssid-ap1
+	freq: 2412.0
+	RX: 7159 bytes (144 packets)
+	TX: 910 bytes (10 packets)
+	signal: -49 dBm
+	tx bitrate: 12.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+mininet-wifi> === B4 ===
+mininet-wifi> Interface ap1-wlan1
+	ifindex 284
+	wdev 0x9500000001
+	addr 02:00:00:00:02:00
+	ssid ssid-ap1
+	type AP
+	wiphy 149
+	channel 1 (2412 MHz), width: 20 MHz (no HT), center1: 2412 MHz
+	txpower 1.00 dBm
+
+mininet-wifi> === B6 ===
+mininet-wifi> PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=4.69 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=2.45 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=2.52 ms
+64 bytes from 10.0.0.2: icmp_seq=4 ttl=64 time=2.47 ms
+64 bytes from 10.0.0.2: icmp_seq=5 ttl=64 time=2.42 ms
+
+--- 10.0.0.2 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4007ms
+rtt min/avg/max/mdev = 2.423/2.909/4.685/0.888 ms
+
+mininet-wifi> *** Encerrando a rede
+*** Stopping 1 controllers
+c0 
+*** Stopping 3 links
+...
+*** Stopping switches/access points
+ap1 
+*** Stopping nodes
+sta1 sta2 
+
+*** Removing WiFi module and Configurations
+*** Killing mac80211_hwsim
+
+*** Done

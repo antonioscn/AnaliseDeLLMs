@@ -1,0 +1,91 @@
+*** Criando os nós da rede
+*** Configurando o modelo de propagação sem fio
+*** Configurando as interfaces e nós da rede
+*** ap1-wlan1: requested 50.00m -> effective 50.00m (delta +0.00m) using tx power 16 dBm
+*** Construindo e iniciando a topologia
+*** Verificando conectividade inicial (pingAll)
+*** Ping: testing ping reachability
+sta1 -> *** sta1 : ('ping -c1  10.0.0.2',)
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=1004 ms
+
+--- 10.0.0.2 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 1003.722/1003.722/1003.722/0.000 ms
+sta2 
+sta2 -> *** sta2 : ('ping -c1  10.0.0.1',)
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=1.54 ms
+
+--- 10.0.0.1 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 1.543/1.543/1.543/0.000 ms
+sta1 
+*** Results: 0% dropped (2/2 received)
+*** Iniciando a interface de linha de comando (CLI)
+*** Starting CLI:
+mininet-wifi> mininet-wifi> === B2 ===
+mininet-wifi> available nodes are: 
+ap1 c0 sta1 sta2
+mininet-wifi> === B3 ===
+mininet-wifi> Connected to 02:00:00:00:02:00 (on sta1-wlan0)
+	SSID: rede-wifi-simples
+	freq: 2412.0
+	RX: 12205 bytes (231 packets)
+	TX: 1271 bytes (14 packets)
+	signal: -34 dBm
+	rx bitrate: 6.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+mininet-wifi> Connected to 02:00:00:00:02:00 (on sta2-wlan0)
+	SSID: rede-wifi-simples
+	freq: 2412.0
+	RX: 12145 bytes (230 packets)
+	TX: 1271 bytes (14 packets)
+	signal: -34 dBm
+	rx bitrate: 6.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+mininet-wifi> === B4 ===
+mininet-wifi> Interface ap1-wlan1
+	ifindex 314
+	wdev 0xb00000001
+	addr 02:00:00:00:02:00
+	ssid rede-wifi-simples
+	type AP
+	wiphy 11
+	channel 1 (2412 MHz), width: 20 MHz (no HT), center1: 2412 MHz
+	txpower 16.00 dBm
+
+mininet-wifi> === B6 ===
+mininet-wifi> PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=1.51 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=1.65 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=1.52 ms
+64 bytes from 10.0.0.2: icmp_seq=4 ttl=64 time=1.51 ms
+64 bytes from 10.0.0.2: icmp_seq=5 ttl=64 time=1.49 ms
+
+--- 10.0.0.2 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4006ms
+rtt min/avg/max/mdev = 1.492/1.535/1.650/0.057 ms
+
+mininet-wifi> *** Encerrando a rede
+*** Stopping 1 controllers
+c0 
+*** Stopping 3 links
+...
+*** Stopping switches/access points
+ap1 
+*** Stopping nodes
+sta1 sta2 
+
+*** Removing WiFi module and Configurations
+*** Killing mac80211_hwsim
+
+*** Done
