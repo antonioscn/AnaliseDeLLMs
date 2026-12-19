@@ -1,0 +1,11 @@
+--- ../rodada1/gemini1-5.py	2026-12-18 12:46:29.135301323 +0000
++++ codigos_ajustados/rodada1/gemini1-5.py	2026-12-19 15:03:26.911708500 +0000
+@@ -6,7 +6,7 @@
+ def topology():
+     """Cria uma rede híbrida com dois APs interligados via cabo, seis estações com mobilidade e um controlador SDN."""
+     # Inicialização da instância Mininet-WiFi com controlador SDN e handover por sinal mais forte (ssf)
+-    net = Mininet_wifi(controller=Controller, ac_method='ssf')
++    net = Mininet_wifi(controller=Controller)
+     # Criação das seis estações sem fio distribuídas inicialmente entre os dois pontos de acesso
+     info("*** Criando os nós da rede\n")
+     sta1 = net.addStation('sta1', mac='00:00:00:00:00:01', ip='10.0.0.1/8',

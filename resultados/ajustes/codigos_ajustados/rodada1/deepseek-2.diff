@@ -1,0 +1,11 @@
+--- ../rodada1/deepseek-2.py	2026-12-18 12:46:29.135301323 +0000
++++ codigos_ajustados/rodada1/deepseek-2.py	2026-12-19 15:03:26.711707120 +0000
+@@ -16,7 +16,7 @@
+     """Cria e executa a topologia Wi-Fi simples."""
+ 
+     # Cria a rede Mininet-WiFi
+-    net = Mininet_wifi()
++    net = Mininet_wifi(autoSetMacs=True)
+ 
+     # Criação das estações sem fio
+     info('*** Criando estações sem fio\n')

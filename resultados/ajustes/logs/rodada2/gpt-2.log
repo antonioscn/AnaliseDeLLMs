@@ -1,0 +1,54 @@
+*** Adicionando controlador SDN
+*** Adicionando estações sem fio
+*** Adicionando ponto de acesso
+*** Configurando nós sem fio
+*** Construindo a rede
+*** Iniciando controlador SDN
+*** Iniciando ponto de acesso
+*** Iniciando CLI
+*** Starting CLI:
+mininet> mininet> === B2 ===
+mininet> available nodes are: 
+ap1 c0 sta1 sta2
+mininet> === B3 ===
+mininet> Not connected.
+
+mininet> Not connected.
+
+mininet> === B4 ===
+mininet> Interface ap1-wlan1
+	ifindex 1313
+	wdev 0x7000000001
+	addr 02:00:00:00:02:00
+	ssid RedeWiFi
+	type AP
+	wiphy 112
+	channel 1 (2412 MHz), width: 20 MHz (no HT), center1: 2412 MHz
+	txpower 14.00 dBm
+
+mininet> === B6 ===
+mininet> PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+From 10.0.0.1 icmp_seq=1 Destination Host Unreachable
+From 10.0.0.1 icmp_seq=2 Destination Host Unreachable
+From 10.0.0.1 icmp_seq=3 Destination Host Unreachable
+From 10.0.0.1 icmp_seq=4 Destination Host Unreachable
+From 10.0.0.1 icmp_seq=5 Destination Host Unreachable
+
+--- 10.0.0.2 ping statistics ---
+5 packets transmitted, 0 received, +5 errors, 100% packet loss, time 4079ms
+pipe 4
+
+mininet> *** Encerrando rede
+*** Stopping 1 controllers
+c0 
+*** Stopping 3 links
+...
+*** Stopping switches/access points
+ap1 
+*** Stopping nodes
+sta1 sta2 
+
+*** Removing WiFi module and Configurations
+*** Killing mac80211_hwsim
+
+*** Done

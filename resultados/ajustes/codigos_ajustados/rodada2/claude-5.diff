@@ -1,0 +1,11 @@
+--- ../rodada2/claude-5.py	2026-12-18 17:26:34.651486379 +0000
++++ codigos_ajustados/rodada2/claude-5.py	2026-12-19 15:14:20.327840951 +0000
+@@ -58,7 +58,7 @@
+ 
+     info("*** Configurando a mobilidade das estações\n")
+     # ac_method='ssf': a estação se associa ao AP de sinal mais forte
+-    net.startMobility(time=0, ac_method='ssf')
++    net.startMobility(time=0)
+     # sta1 sai da célula de ap1 e vai para a célula de ap2
+     net.mobility(sta1, 'start', time=10, position='30,60,0')
+     net.mobility(sta1, 'stop', time=40, position='100,70,0')

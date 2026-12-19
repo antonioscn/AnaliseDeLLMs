@@ -1,0 +1,387 @@
+*** Adicionando controlador SDN
+*** Adicionando seis estações sem fio
+*** Adicionando pontos de acesso Wi-Fi
+*** Configurando nós sem fio
+*** ap1-wlan1: minimum tx power (1 dBm) yields 50.00m for requested 50.00m (delta +0.00m)
+*** ap2-wlan1: minimum tx power (1 dBm) yields 50.00m for requested 50.00m (delta +0.00m)
+*** Criando enlace Ethernet entre AP1 e AP2
+*** Configurando mobilidade das estações
+*** Construindo a rede
+*** Iniciando controlador SDN
+*** Iniciando pontos de acesso
+
+*** TOPOLOGIA HÍBRIDA CONFIGURADA ***
+*** Controlador: c0
+*** AP1: Canal 1
+*** AP2: Canal 11
+*** Estações iniciais AP1: sta1, sta2, sta3
+*** Estações iniciais AP2: sta4, sta5, sta6
+*** Enlace cabeado: ap1 <--> ap2
+*** Mobilidade: sta2, sta3 e sta5
+
+*** Iniciando CLI do Mininet-WiFi
+*** Starting CLI:
+mininet> mininet> === A4 ===
+mininet> [('sta1', ''), ('sta2', ''), ('sta3', ''), ('sta4', ''), ('sta5', ''), ('sta6', '')]
+mininet> === PERDA ===
+mininet> Exception in thread wifiParameters:
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.10/threading.py", line 953, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 175, in parameters
+    self.config_links(mob_nodes)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 199, in config_links
+    ack = self.check_in_range(intf, ap_intf)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 143, in check_in_range
+    self.ap_out_of_range(intf, ap_intf)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 109, in ap_out_of_range
+    intf.disconnect(ap_intf)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/link.py", line 542, in disconnect
+    self.iwdev_cmd('{} disconnect'.format(self.name))
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/link.py", line 117, in iwdev_cmd
+    return self.cmd('iw dev', *args)
+  File "/usr/local/lib/python3.10/dist-packages/mininet/link.py", line 70, in cmd
+    return self.node.cmd( *args, **kwargs )
+  File "/usr/local/lib/python3.10/dist-packages/mininet/node.py", line 386, in cmd
+    self.sendCmd( *args, **kwargs )
+  File "/usr/local/lib/python3.10/dist-packages/mininet/node.py", line 303, in sendCmd
+    assert self.shell and not self.waiting
+AssertionError
+PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+From 10.0.0.2 icmp_seq=1 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=2 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=3 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=4 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=5 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=6 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=7 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=8 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=9 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=10 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=11 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=12 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=13 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=14 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=15 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=16 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=17 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=18 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=19 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=20 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=21 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=22 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=23 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=24 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=25 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=26 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=27 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=28 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=29 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=30 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=31 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=32 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=33 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=34 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=35 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=36 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=37 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=38 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=39 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=40 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=41 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=42 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=43 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=44 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=45 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=46 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=47 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=48 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=49 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=50 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=51 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=52 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=53 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=54 Destination Host Unreachable
+From 10.0.0.2 icmp_seq=55 Destination Host Unreachable
+
+--- 10.0.0.5 ping statistics ---
+55 packets transmitted, 0 received, +55 errors, 100% packet loss, time 55290ms
+pipe 4
+
+mininet> === A2 ===
+mininet> available nodes are: 
+ap1 ap2 c0 sta1 sta2 sta3 sta4 sta5 sta6
+mininet> ap1-eth2<->ap2-eth2 (OK OK) 
+ap1-wlan1<->wifi (use iw/iwconfig to check connectivity) 
+ap2-wlan1<->wifi (use iw/iwconfig to check connectivity) 
+sta1-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta2-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta3-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta4-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta5-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta6-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+ap1-wlan1<->wifi (use iw/iwconfig to check connectivity) 
+ap2-wlan1<->wifi (use iw/iwconfig to check connectivity) 
+sta1-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta2-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta3-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta4-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta5-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+sta6-wlan0<->wifi (use iw/iwconfig to check connectivity) 
+mininet> Interface ap1-wlan1
+	ifindex 1347
+	wdev 0x8300000001
+	addr 02:00:00:00:06:00
+	ssid RedeWiFi1
+	type AP
+	wiphy 131
+	channel 1 (2412 MHz), width: 20 MHz (no HT), center1: 2412 MHz
+	txpower 1.00 dBm
+
+mininet> Interface ap2-wlan1
+	ifindex 1348
+	wdev 0x8400000001
+	addr 02:00:00:00:07:00
+	ssid RedeWiFi2
+	type AP
+	wiphy 132
+	channel 11 (2462 MHz), width: 20 MHz (no HT), center1: 2462 MHz
+	txpower 1.00 dBm
+
+mininet> === A5 ===
+mininet> [('sta1', ''), ('sta2', ''), ('sta3', ''), ('sta4', ''), ('sta5', ''), ('sta6', '')]
+mininet> === A6 ===
+mininet> *** Ping: testing ping reachability
+sta1 -> *** sta1 : ('ping -c1  10.0.0.2',)
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+From 10.0.0.1 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.2 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta1 : ('ping -c1  10.0.0.3',)
+PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+From 10.0.0.1 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta1 : ('ping -c1  10.0.0.4',)
+PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+From 10.0.0.1 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta1 : ('ping -c1  10.0.0.5',)
+PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+From 10.0.0.1 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta1 : ('ping -c1  10.0.0.6',)
+PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+From 10.0.0.1 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X 
+sta2 -> *** sta2 : ('ping -c1  10.0.0.1',)
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+From 10.0.0.2 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.1 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta2 : ('ping -c1  10.0.0.3',)
+PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+From 10.0.0.2 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta2 : ('ping -c1  10.0.0.4',)
+PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+From 10.0.0.2 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta2 : ('ping -c1  10.0.0.5',)
+PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+From 10.0.0.2 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta2 : ('ping -c1  10.0.0.6',)
+PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+From 10.0.0.2 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X 
+sta3 -> *** sta3 : ('ping -c1  10.0.0.1',)
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+From 10.0.0.3 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.1 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta3 : ('ping -c1  10.0.0.2',)
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+From 10.0.0.3 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.2 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta3 : ('ping -c1  10.0.0.4',)
+PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+From 10.0.0.3 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta3 : ('ping -c1  10.0.0.5',)
+PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+From 10.0.0.3 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta3 : ('ping -c1  10.0.0.6',)
+PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+From 10.0.0.3 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X 
+sta4 -> *** sta4 : ('ping -c1  10.0.0.1',)
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+From 10.0.0.4 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.1 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta4 : ('ping -c1  10.0.0.2',)
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+From 10.0.0.4 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.2 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta4 : ('ping -c1  10.0.0.3',)
+PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+From 10.0.0.4 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta4 : ('ping -c1  10.0.0.5',)
+PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+From 10.0.0.4 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta4 : ('ping -c1  10.0.0.6',)
+PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+From 10.0.0.4 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X 
+sta5 -> *** sta5 : ('ping -c1  10.0.0.1',)
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+From 10.0.0.5 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.1 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta5 : ('ping -c1  10.0.0.2',)
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+From 10.0.0.5 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.2 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta5 : ('ping -c1  10.0.0.3',)
+PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+From 10.0.0.5 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta5 : ('ping -c1  10.0.0.4',)
+PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+From 10.0.0.5 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta5 : ('ping -c1  10.0.0.6',)
+PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+From 10.0.0.5 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X 
+sta6 -> *** sta6 : ('ping -c1  10.0.0.1',)
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+From 10.0.0.6 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.1 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta6 : ('ping -c1  10.0.0.2',)
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+From 10.0.0.6 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.2 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta6 : ('ping -c1  10.0.0.3',)
+PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+From 10.0.0.6 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta6 : ('ping -c1  10.0.0.4',)
+PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+From 10.0.0.6 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X *** sta6 : ('ping -c1  10.0.0.5',)
+PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+From 10.0.0.6 icmp_seq=1 Destination Host Unreachable
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+
+X 
+*** Results: 100% dropped (0/30 received)
+mininet> *** Encerrando a rede Mininet-WiFi
+*** Stopping 1 controllers
+c0 
+*** Stopping 17 links
+.................
+*** Stopping switches/access points
+ap1 ap2 
+*** Stopping nodes
+sta1 sta2 sta3 sta4 sta5 sta6 
+
+*** Removing WiFi module and Configurations
+*** Killing mac80211_hwsim
+
+*** Done

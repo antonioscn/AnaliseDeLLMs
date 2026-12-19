@@ -1,0 +1,27 @@
+*** Criando controlador SDN
+*** Criando pontos de acesso
+*** Criando estações sem fio com IP padrão do Mininet-WiFi
+*** Configurando nós sem fio
+*** Adicionando enlaces Wi-Fi
+*** Adicionando enlace cabeado entre os APs
+*** Iniciando módulo de mobilidade
+*** Construindo a rede
+*** Iniciando controlador
+*** Iniciando pontos de acesso
+*** Definindo trajetórias de mobilidade
+Traceback (most recent call last):
+  File "/home/proj-mininet/mininet-wifi/avaliacao/rodada3/deepseek-6.py", line 125, in <module>
+    topology()
+  File "/home/proj-mininet/mininet-wifi/avaliacao/rodada3/deepseek-6.py", line 94, in topology
+    net.mobility(sta2, 'stop', time=1, position='25,60,0')
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/net.py", line 1377, in mobility
+    ConfigMobility(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 214, in __init__
+    self.config_mobility(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 231, in config_mobility
+    self.calculate_diff_time(node, kwargs['time'])
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 63, in calculate_diff_time
+    node.moveFac = self.move_factor(node, diff_time)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 42, in move_factor
+    pos = round(pos_x/diff_time*0.1, 2),\
+ZeroDivisionError: float division by zero

@@ -1,0 +1,11 @@
+--- ../rodada2/gpt-1.py	2026-12-18 17:26:34.659486433 +0000
++++ codigos_ajustados/rodada2/gpt-1.py	2026-12-19 15:14:19.847838097 +0000
+@@ -3,7 +3,7 @@
+ # Importações necessárias
+ from mininet.node import Controller
+ from mininet.log import setLogLevel, info
+-from mininet.wifi.net import Mininet_wifi
++from mn_wifi.net import Mininet_wifi
+ from mininet.cli import CLI
+ 
+ 

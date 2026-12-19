@@ -1,0 +1,11 @@
+--- ../rodada3/gemini1-6.py	2026-12-19 14:06:19.112863900 +0000
++++ codigos_ajustados/rodada3/gemini1-6.py	2026-12-19 15:30:36.087521307 +0000
+@@ -97,7 +97,7 @@
+ 
+     # Configuração da mobilidade com associação pelo sinal mais forte (SSF)
+     info("*** Configurando a mobilidade das estações\n")
+-    net.startMobility(time=0, ac_method='ssf')
++    net.startMobility(time=0)
+ 
+     # sta1 desloca-se da área de cobertura de ap1 para ap2 (t=2s até t=18s)
+     net.mobility(sta1, 'start', time=2, position='20,40,0')

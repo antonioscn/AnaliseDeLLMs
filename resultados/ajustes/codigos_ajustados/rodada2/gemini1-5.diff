@@ -1,0 +1,11 @@
+--- ../rodada2/gemini1-5.py	2026-12-18 17:26:34.655486406 +0000
++++ codigos_ajustados/rodada2/gemini1-5.py	2026-12-19 15:14:20.447841664 +0000
+@@ -8,7 +8,7 @@
+ 
+ def topology():
+     # Inicializa o Mininet-WiFi com controlador SDN e handover pelo sinal mais forte (SSF)
+-    net = Mininet_wifi(controller=Controller, ac_method='ssf')
++    net = Mininet_wifi(controller=Controller)
+ 
+     # Cria as 6 estações sem fio distribuídas entre as áreas de ap1 e ap2
+     info("*** Criando os nós da topologia\n")

@@ -1,0 +1,11 @@
+--- ../rodada1/claude-5.py	2026-12-18 12:46:29.135301323 +0000
++++ codigos_ajustados/rodada1/claude-5.py	2026-12-19 15:03:26.815707838 +0000
+@@ -65,7 +65,7 @@
+     # Mobilidade: 'ssf' (Strongest Signal First) troca de AP pelo sinal
+     # mais forte, garantindo o handover entre as células
+     info("*** Configurando mobilidade\n")
+-    net.startMobility(time=0, ac_method='ssf')
++    net.startMobility(time=0)
+ 
+     # sta5: atravessa da célula do ap1 para a do ap2 entre 1 s e 60 s
+     net.mobility(sta5, 'start', time=1, position='20,50,0')

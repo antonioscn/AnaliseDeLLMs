@@ -1,0 +1,11 @@
+--- ../rodada3/gemini2-5.py	2026-12-19 14:06:19.112863900 +0000
++++ codigos_ajustados/rodada3/gemini2-5.py	2026-12-19 15:30:36.183522058 +0000
+@@ -8,7 +8,7 @@
+ 
+ def topology():
+     # Inicializa a instância do Mininet-WiFi com suporte a controlador SDN padrão
+-    net = Mininet_wifi(controller=Controller)
++    net = Mininet_wifi(controller=Controller, autoSetMacs=True)
+ 
+     info("*** Criando os nós da rede\n")
+     # Adiciona seis estações sem fio: sta1 a sta3 próximas ao ap1 e sta4 a sta6 próximas ao ap2

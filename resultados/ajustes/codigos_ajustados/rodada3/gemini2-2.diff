@@ -1,0 +1,16 @@
+--- ../rodada3/gemini2-2.py	2026-12-19 14:06:19.112863900 +0000
++++ codigos_ajustados/rodada3/gemini2-2.py	2026-12-19 15:30:36.431523999 +0000
+@@ -27,12 +27,12 @@
+ 
+     info("*** Criando os enlaces sem fio\n")
+     # Conecta ambas as estações ao ponto de acesso via Wi-Fi
++    net.configureNodes()
+     net.addLink(sta1, ap1)
+     net.addLink(sta2, ap1)
+ 
+     info("*** Configurando os nós sem fio\n")
+     # Configura os rádios virtuais e interfaces Wi-Fi das estações e do AP
+-    net.configureNodes()
+ 
+     info("*** Construindo a topologia\n")
+     # Constrói a topologia da rede emulada

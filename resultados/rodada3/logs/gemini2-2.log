@@ -1,0 +1,15 @@
+*** Criando os nós da rede
+*** Configurando o modelo de propagação
+*** Criando os enlaces sem fio
+Traceback (most recent call last):
+  File "/home/proj-mininet/mininet-wifi/avaliacao/rodada3/gemini2-2.py", line 58, in <module>
+    topology()
+  File "/home/proj-mininet/mininet-wifi/avaliacao/rodada3/gemini2-2.py", line 30, in topology
+    net.addLink(sta1, ap1)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/net.py", line 942, in addLink
+    self.infra_tc(node1, node2, port1, port2, cls, **params)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/net.py", line 876, in infra_tc
+    intf, ap_intf = self.get_intf(node1, node2, port1, port2)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/net.py", line 857, in get_intf
+    intf1 = n1.wintfs[wlan1]
+KeyError: 0
