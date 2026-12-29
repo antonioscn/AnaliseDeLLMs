@@ -1,0 +1,18 @@
+{
+  "model": "mininet-qwen",
+  "created_at": "2026-12-29T02:02:09.653189787Z",
+  "message": {
+    "role": "assistant",
+    "content": "```python\n#!/usr/bin/env python\n\nfrom mininet.log import setLogLevel, info\nfrom mn_wifi.cli import CLI\nfrom mn_wifi.net import Mininet_wifi\n\n\ndef topology():\n    \"Cria a rede.\"\n    net = Mininet_wifi()\n\n    info(\"*** Criando os nós\\n\")\n    sta1 = net.addStation('sta1', mac='00:00:00:00:00:01', ip='10.0.0.1/8')\n    sta2 = net.addStation('sta2', mac='00:00:00:00:00:02', ip='10.0.0.2/8')\n    sta3 = net.addStation('sta3', mac='00:00:00:00:00:03', ip='10.0.0.3/8')\n    sta4 = net.addStation('sta4', mac='00:00:00:00:00:04', ip='10.0.0.4/8')\n    sta5 = net.addStation('sta5', mac='00:00:00:00:00:05', ip='10.0.0.5/8')\n    sta6 = net.addStation('sta6', mac='00:00:00:00:00:06', ip='10.0.0.6/8')\n    ap1 = net.addAccessPoint('ap1', ssid=\"simpletopo1\", mode=\"g\",\n                             channel=\"1\", position='15,30,0', range=25)\n    ap2 = net.addAccessPoint('ap2', ssid=\"simpletopo2\", mode=\"g\",\n                             channel=\"6\", position='55,30,0', range=25)\n    c0 = net.addController('c0')\n\n    info(\"*** Configurando os nós\\n\")\n    net.configureNodes()\n\n    info(\"*** Associando as estações\\n\")\n    net.addLink(sta1, ap1)\n    net.addLink(sta2, ap1)\n    net.addLink(sta3, ap1)\n    net.addLink(sta4, ap2)\n    net.addLink(sta5, ap2)\n    net.addLink(sta6, ap2)\n\n    info(\"*** Criando o enlace entre os APs\\n\")\n    net.addLink(ap1, ap2)\n\n    net.startMobility(time=0)\n    net.mobility(sta1, 'start', time=0, position='10,30,0')\n    net.mobility(sta2, 'start', time=0, position='5,40,0')\n    net.mobility(sta3, 'start', time=0, position='75,40,0')\n    net.mobility(sta4, 'start', time=0, position='60,30,0')\n    net.mobility(sta5, 'start', time=0, position='80,30,0')\n    net.mobility(sta6, 'start', time=0, position='90,30,0')\n\n    info(\"*** Iniciando a rede\\n\")\n    net.build()\n    c0.start()\n    ap1.start([c0])\n    ap2.start([c0])\n\n    info(\"*** Executando a CLI\\n\")\n    CLI(net)\n\n    net.stopMobility(time=1)\n    info(\"*** Encerrando a rede\\n\")\n    net.stop()\n\n\nif __name__ == '__main__':\n    setLogLevel('info')\n    topology()\n```"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2354361819130,
+  "load_duration": 1942637,
+  "prompt_eval_count": 4541,
+  "prompt_eval_cached_count": 4425,
+  "prompt_eval_duration": 175384195000,
+  "eval_count": 786,
+  "eval_duration": 2178501481999,
+  "duracao_s": 2354.372
+}

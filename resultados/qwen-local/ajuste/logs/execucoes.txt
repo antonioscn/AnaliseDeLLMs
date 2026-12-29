@@ -1,0 +1,3 @@
+2026-12-29 13:08:23;ajuste/rodada2/qwen-3.py;avaliacao_rodada2/comandos/qwen-3.txt;ajuste/logs/rodada2_qwen-3.log;rc=0;21s
+2026-12-29 13:08:48;ajuste/rodada2/qwen-4.py;avaliacao_rodada2/comandos/qwen-4.txt;ajuste/logs/rodada2_qwen-4.log;rc=0;21s
+2026-12-29 13:09:13;ajuste/rodada3/qwen-3.py;avaliacao_rodada3/comandos/qwen-3.txt;ajuste/logs/rodada3_qwen-3.log;rc=0;21s

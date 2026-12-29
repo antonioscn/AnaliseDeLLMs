@@ -1,0 +1,14 @@
+2026-12-28 13:59:50 rodada 2: início, seed=2
+2026-12-28 13:59:50 prompt 1: enviado
+2026-12-28 15:08:43 prompt 1: 4132.9s, eval_count=332, done_reason=stop
+2026-12-28 15:08:43 prompt 2: enviado
+2026-12-28 15:24:46 prompt 2: 963.3s, eval_count=302, done_reason=stop
+2026-12-28 15:24:46 prompt 3: enviado
+2026-12-28 15:42:37 prompt 3: 1070.7s, eval_count=399, done_reason=stop
+2026-12-28 15:42:37 prompt 4: enviado
+2026-12-28 16:08:39 prompt 4: 1562.1s, eval_count=458, done_reason=stop
+2026-12-28 16:08:39 prompt 5: enviado
+2026-12-28 16:43:16 prompt 5: 2076.5s, eval_count=692, done_reason=stop
+2026-12-28 16:43:16 prompt 6: enviado
+2026-12-28 17:31:44 prompt 6: 2908.8s, eval_count=770, done_reason=stop
+2026-12-28 17:31:44 salvo em /home/proj-mininet/mininet-wifi/avaliacao/qwen/respostas/rodada2

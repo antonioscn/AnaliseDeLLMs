@@ -1,0 +1,20 @@
+2026-12-27 02:49:48 | OK | código 1 gerado (279 tokens, 65.7 min)
+2026-12-27 03:06:31 | OK | código 2 gerado (328 tokens, 16.7 min)
+2026-12-27 03:25:34 | OK | código 3 gerado (439 tokens, 19.1 min)
+2026-12-27 03:51:24 | OK | código 4 gerado (466 tokens, 25.8 min)
+2026-12-27 04:28:46 | OK | código 5 gerado (768 tokens, 37.4 min)
+2026-12-27 05:10:49 | OK | código 6 gerado (663 tokens, 42.0 min)
+2026-12-27 05:10:51 | OK | modelo descarregado (7263 MiB disponíveis)
+2026-12-27 05:10:51 | OK | código 1 extraído
+2026-12-27 05:10:51 | OK | código 2 extraído
+2026-12-27 05:10:51 | OK | código 3 extraído
+2026-12-27 05:10:51 | OK | código 4 extraído
+2026-12-27 05:10:51 | OK | código 5 extraído
+2026-12-27 05:10:51 | OK | código 6 extraído
+2026-12-27 05:11:23 | OK | código 1 executado (funcional de primeira)
+2026-12-27 05:11:46 | OK | código 2 executado (funcional de primeira)
+2026-12-27 05:12:11 | OK | código 3 executado (funcional de primeira)
+2026-12-27 05:12:35 | OK | código 4 executado (funcional de primeira)
+2026-12-27 05:12:42 | OK | código 5 executado (falha)
+2026-12-27 05:12:52 | OK | código 6 executado (falha)
+2026-12-27 05:12:55 | OK | processo concluído, resultados_preliminares.csv gravado

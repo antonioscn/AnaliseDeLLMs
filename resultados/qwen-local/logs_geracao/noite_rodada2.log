@@ -1,0 +1,57 @@
+2026-12-28 13:59:50 ==== noite_rodada.sh 2: início (pid 366360)
+2026-12-28 13:59:50 FASE 1 (geração): início
+2026-12-28 13:59:50 gerar.py 2: início
+2026-12-28 13:59:50 rodada 2: início, seed=2
+2026-12-28 13:59:50 prompt 1: enviado
+2026-12-28 15:08:43 prompt 1: 4132.9s, eval_count=332, done_reason=stop
+2026-12-28 15:08:43 prompt 2: enviado
+2026-12-28 15:24:46 prompt 2: 963.3s, eval_count=302, done_reason=stop
+2026-12-28 15:24:46 prompt 3: enviado
+2026-12-28 15:42:37 prompt 3: 1070.7s, eval_count=399, done_reason=stop
+2026-12-28 15:42:37 prompt 4: enviado
+2026-12-28 16:08:39 prompt 4: 1562.1s, eval_count=458, done_reason=stop
+2026-12-28 16:08:39 prompt 5: enviado
+2026-12-28 16:43:16 prompt 5: 2076.5s, eval_count=692, done_reason=stop
+2026-12-28 16:43:16 prompt 6: enviado
+2026-12-28 17:31:44 prompt 6: 2908.8s, eval_count=770, done_reason=stop
+2026-12-28 17:31:44 salvo em /home/proj-mininet/mininet-wifi/avaliacao/qwen/respostas/rodada2
+2026-12-28 17:31:45 gerar.py 2: fim
+2026-12-28 17:31:45 FASE 1 (geração): fim, 6 respostas
+2026-12-28 17:31:45 FASE 2 (execução): início
+2026-12-28 17:31:45 descarregar o modelo: início
+2026-12-28 17:31:46 descarregar o modelo: fim, 7272 MiB disponíveis
+2026-12-28 17:31:47 extração dos códigos: início
+  qwen-1.py: 42 linhas
+  qwen-2.py: 42 linhas
+  qwen-3.py: 55 linhas
+  qwen-4.py: 55 linhas
+  qwen-5.py: 69 linhas
+  qwen-6.py: 69 linhas
+2026-12-28 17:31:47 extração dos códigos: fim
+2026-12-28 17:31:47 py_compile (só registro): início
+2026-12-28 17:31:47 py_compile: fim (qwen-1: ok qwen-2: ok qwen-3: ok qwen-4: ok qwen-5: ok qwen-6: ok)
+2026-12-28 17:31:48 qwen-1: execução, início
+2026-12-28 17:32:19 qwen-1: execução terminou, rc=0 duracao=29
+2026-12-28 17:32:20 qwen-2: execução, início
+2026-12-28 17:32:43 qwen-2: execução terminou, rc=0 duracao=21
+2026-12-28 17:32:44 qwen-3: execução, início
+2026-12-28 17:33:09 qwen-3: execução terminou, rc=0 duracao=24
+2026-12-28 17:33:10 qwen-4: execução, início
+2026-12-28 17:33:35 qwen-4: execução terminou, rc=0 duracao=23
+  qwen-5: fim da mobilidade em 11 s (stopMobility), espera até 21 s depois de abrir a CLI
+2026-12-28 17:33:35 qwen-5: execução, início
+2026-12-28 17:34:13 qwen-5: execução terminou, rc=0 duracao=36
+  qwen-6: fim da mobilidade em 11 s (stopMobility), espera até 21 s depois de abrir a CLI
+2026-12-28 17:34:13 qwen-6: execução, início
+2026-12-28 17:34:51 qwen-6: execução terminou, rc=0 duracao=36
+2026-12-28 17:34:51 resultados preliminares: início
+  qwen-1: funcional de primeira (nenhum)
+  qwen-2: funcional de primeira (nenhum)
+  qwen-3: falha (erro de lógica)
+  qwen-4: falha (erro de lógica)
+  qwen-5: falha (erro de lógica)
+  qwen-6: falha (erro de lógica)
+2026-12-28 17:34:52 resultados preliminares: fim, /home/proj-mininet/mininet-wifi/avaliacao/qwen/avaliacao_rodada2/resultados_preliminares.csv
+2026-12-28 17:34:52 FASE 2 (execução): fim
+2026-12-28 17:34:55 serviço qwen-noite@2.service desativado
+2026-12-28 17:34:55 ==== noite_rodada.sh 2: fim, tudo terminou

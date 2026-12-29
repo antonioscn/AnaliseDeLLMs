@@ -1,0 +1,11 @@
+--- codigos/rodada2/qwen-4.py
++++ ajuste/rodada2/qwen-4.py
+@@ -33,7 +33,7 @@
+     net.addLink(sta4, ap2)
+ 
+     info("*** Criando o enlace entre os APs\n")
+-    net.addLink(ap1, s1)
++    net.addLink(ap1, ap2)
+     net.addLink(ap2, s1)
+ 
+     info("*** Iniciando a rede\n")

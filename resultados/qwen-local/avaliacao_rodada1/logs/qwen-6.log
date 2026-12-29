@@ -1,0 +1,26 @@
+*** Criando os nós
+*** Configurando os nós
+*** ap1-wlan1: minimum tx power (1 dBm) yields 30.00m for requested 30.00m (delta +0.00m)
+*** ap2-wlan1: minimum tx power (1 dBm) yields 30.00m for requested 30.00m (delta +0.00m)
+*** Associando as estações e criando os enlaces
+*** Configurando a mobilidade
+Traceback (most recent call last):
+  File "/home/proj-mininet/mininet-wifi/avaliacao/qwen/codigos/rodada1/qwen-6.py", line 62, in <module>
+    topology()
+  File "/home/proj-mininet/mininet-wifi/avaliacao/qwen/codigos/rodada1/qwen-6.py", line 45, in topology
+    net.stopMobility(time=11)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/net.py", line 1559, in stopMobility
+    self.auto_association()
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/net.py", line 1796, in auto_association
+    ConfigMobLinks(node)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 237, in __init__
+    self.config_mob_links(node)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 249, in config_mob_links
+    self.config_links(nodes)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 199, in config_links
+    ack = self.check_in_range(intf, ap_intf)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/mobility.py", line 141, in check_in_range
+    dist = intf.node.get_distance_to(ap_intf.node)
+  File "/usr/local/lib/python3.10/dist-packages/mininet_wifi-2.7-py3.10.egg/mn_wifi/node.py", line 295, in get_distance_to
+    pos_dst = dst.position
+AttributeError: 'OVSAP' object has no attribute 'position'. Did you mean: 'setPosition'?

@@ -1,0 +1,18 @@
+{
+  "model": "mininet-qwen",
+  "created_at": "2026-12-27T03:51:24.510559695Z",
+  "message": {
+    "role": "assistant",
+    "content": "```python\n#!/usr/bin/env python\n\n'Exemplo de uma topologia com dois APs em canais não sobrepostos'\n\nfrom mininet.log import setLogLevel, info\nfrom mn_wifi.cli import CLI\nfrom mn_wifi.net import Mininet_wifi\n\n\ndef topology():\n    \"Cria a rede.\"\n    net = Mininet_wifi()\n\n    info(\"*** Criando os nós\\n\")\n    sta1 = net.addStation('sta1', mac='00:00:00:00:00:01')\n    sta2 = net.addStation('sta2', mac='00:00:00:00:00:02')\n    sta3 = net.addStation('sta3', mac='00:00:00:00:00:03')\n    sta4 = net.addStation('sta4', mac='00:00:00:00:00:04')\n    ap1 = net.addAccessPoint('ap1', ssid='ssid-ap1', mode='g', channel='1',\n                             position='10,20,0', range=30)\n    ap2 = net.addAccessPoint('ap2', ssid='ssid-ap2', mode='g', channel='6',\n                             position='50,20,0', range=30)\n    c0 = net.addController('c0')\n\n    info(\"*** Configurando os nós\\n\")\n    net.configureNodes()\n\n    info(\"*** Associando as estações e criando os enlaces\\n\")\n    net.addLink(sta1, ap1)\n    net.addLink(sta2, ap1)\n    net.addLink(sta3, ap2)\n    net.addLink(sta4, ap2)\n    net.addLink(ap1, ap2)\n\n    info(\"*** Iniciando a rede\\n\")\n    net.build()\n    c0.start()\n    ap1.start([c0])\n    ap2.start([c0])\n\n    info(\"*** Executando a CLI\\n\")\n    CLI(net)\n\n    info(\"*** Encerrando a rede\\n\")\n    net.stop()\n\n\nif __name__ == '__main__':\n    setLogLevel('info')\n    topology()\n```"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1550019280950,
+  "load_duration": 7859808,
+  "prompt_eval_count": 3918,
+  "prompt_eval_cached_count": 3655,
+  "prompt_eval_duration": 385999766000,
+  "eval_count": 466,
+  "eval_duration": 1163592360000,
+  "duracao_s": 1550.031
+}
